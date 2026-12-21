@@ -23,12 +23,13 @@ jobs:
         include:
           - userName: harryzhaozy
             repoName: TVBoxOS
-            branchName: main
+            branchName: diagnostics/live-tune-telemetry
+            # main
             jdkVersion: 17
-          - userName: takagen99
-            repoName: Box
-            branchName: main
-            jdkVersion: 17
+        #  - userName: takagen99
+        #    repoName: Box
+        #    branchName: main
+        #    jdkVersion: 17
         #  - userName: FongMi
         #    repoName: TV
         #    branchName: release
