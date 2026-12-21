@@ -23,7 +23,7 @@ jobs:
         include:
           - userName: harryzhaozy
             repoName: TVBoxOS
-            branchName: diagnostics-live-buffer-metrics
+            branchName: fix-live-iptv-rebuffer
             # main
             jdkVersion: 17
         #  - userName: takagen99
