@@ -23,7 +23,7 @@ jobs:
         include:
           - userName: harryzhaozy
             repoName: TVBoxOS
-            branchName: diagnostics/live-tune-telemetry
+            branchName: "diagnostics/live-tune-telemetry"
             # main
             jdkVersion: 17
         #  - userName: takagen99
