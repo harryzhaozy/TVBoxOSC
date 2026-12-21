@@ -23,7 +23,7 @@ jobs:
         include:
           - userName: harryzhaozy
             repoName: TVBoxOS
-            branchName: "diagnostics/live-tune-telemetry"
+            branchName: diagnostics-live-tune-telemetry
             # main
             jdkVersion: 17
         #  - userName: takagen99
@@ -185,8 +185,7 @@ jobs:
         uses: actions/upload-artifact@v4
         if: ${{ env.commit }}
         with:
-          //临时修改name: ${{ matrix.userName }}-${{ matrix.repoName }}-${{ matrix.branchName }}
-          name: ${{ matrix.userName }}-${{ matrix.repoName }}-diagnostics
+          name: ${{ matrix.userName }}-${{ matrix.repoName }}-${{ matrix.branchName }}
           path: |
             TVBoxOSC/apk/*
 
